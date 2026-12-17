@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c4058">
+  <title>The Heart of Our Home | Mom</title>
+  <style>
+    :root{--rose:#9c536c;--deep:#452b3a;--cream:#fffaf6;--gold:#c69a62;--ink:#332832}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+    .hero{min-height:88vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem;padding:7rem max(7vw,24px) 5rem;background:linear-gradient(135deg,#f7e9e5,#fffaf6 55%,#f0dce2);position:relative;overflow:hidden}
+    .hero:after{content:"♡";position:absolute;font-size:28rem;color:#9c536c0c;right:-2rem;bottom:-9rem;line-height:1}
+    .eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font:600 .75rem Arial,sans-serif}
+    h1{font-size:clamp(3.2rem,7vw,6.6rem);line-height:.98;margin:1rem 0;color:var(--deep);font-weight:500}
+    h1 em{color:var(--rose);font-weight:400}
+    .intro{font-size:1.2rem;line-height:1.8;max-width:550px;color:#66545e}
+    .cta{display:inline-block;margin-top:1.4rem;padding:14px 24px;border-radius:40px;background:var(--rose);color:white;text-decoration:none;font:600 .9rem Arial,sans-serif;letter-spacing:.04em;box-shadow:0 8px 22px #9c536c30}
+    .hero-photo{position:relative;z-index:1;max-width:440px;justify-self:center}
+    .hero-photo img{width:100%;height:min(68vh,650px);object-fit:cover;object-position:center 25%;border-radius:48% 48% 12px 12px;box-shadow:0 22px 55px #53304430}
+    .photo-note{text-align:center;color:var(--rose);font-style:italic;margin-top:1rem}
+    section{padding:5.5rem max(7vw,24px)}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 2.8rem}
+    h2{font-size:clamp(2.2rem,4vw,3.6rem);font-weight:500;color:var(--deep);margin:.5rem 0 1rem}
+    .section-head p{font:1rem/1.8 Arial,sans-serif;color:#776873}
+    .story{background:white}
+    .story-card{max-width:850px;margin:auto;text-align:center;padding:2.5rem 2rem;border:1px solid #ead9df;border-radius:18px;background:linear-gradient(145deg,#fff,#fff8f8)}
+    .story-card .heart{font-size:2rem;color:var(--rose)}
+    .story-card p{font-size:1.22rem;line-height:1.95;color:#5d4b55}
+    .gallery{background:#f7eeed}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1120px;margin:auto}
+    .tile{margin:0;overflow:hidden;border-radius:14px;background:white;box-shadow:0 8px 25px #4d263012}
+    .tile img{display:block;width:100%;height:390px;object-fit:cover;transition:transform .5s}
+    .tile:hover img{transform:scale(1.035)}
+    .tile figcaption{padding:14px 16px;color:#765867;font-style:italic;text-align:center}
+    .quote{background:var(--deep);color:#fff;text-align:center;padding:5rem 24px}
+    .quote blockquote{max-width:850px;margin:0 auto;font-size:clamp(1.7rem,4vw,3rem);line-height:1.45;font-style:italic}
+    .quote p{color:#e9cbd5;font: .85rem Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-top:1.5rem}
+    footer{text-align:center;padding:2.5rem 20px;color:#8a6c7b;font: .85rem Arial,sans-serif}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding-top:5rem;gap:2rem}.hero-photo{grid-row:1}.hero-photo img{height:52vh;max-height:480px}.intro{margin:auto}.grid{grid-template-columns:repeat(2,1fr)}.tile img{height:290px}}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}.tile img{height:420px}section{padding:4rem 20px}.story-card{padding:2rem 1.2rem}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="home">
+    <div>
+      <div class="eyebrow">A little page, with lots of love</div>
+      <h1>The heart<br>of our <em>home.</em></h1>
+      <p class="intro">For the woman whose love makes ordinary days special. This little corner of the internet is dedicated to celebrating you, Mom — your warmth, your strength, and all the beautiful memories you give us.</p>
+      <a class="cta" href="#gallery">See our memories ↓</a>
+    </div>
+    <div class="hero-photo">
+      <img src="images/1492.jpg" alt="Mom smiling in her black outfit">
+      <div class="photo-note">Our forever favourite person ♡</div>
+    </div>
+  </header>
+
+  <section class="story" id="about">
+    <div class="section-head">
+      <div class="eyebrow">A note from the heart</div>
+      <h2>What makes you, you</h2>
+    </div>
+    <div class="story-card">
+      <div class="heart">♡</div>
+      <p>Thank you for every little thing — for the care that often goes unnoticed, the patience that never runs out, the advice that guides us, and the love that makes everything feel a little brighter.</p>
+      <p>No photograph can capture everything you mean to us. But these moments are small reminders of how lucky we are to have you. We love you, Mom.</p>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="section-head">
+      <div class="eyebrow">Little moments, lasting memories</div>
+      <h2>A gallery of you</h2>
+      <p>Every picture holds a moment worth keeping.</p>
+    </div>
+    <div class="grid">
+      <figure class="tile"><img src="images/4167.jpg" alt="Mom in a casual outfit at home"><figcaption>Everyday elegance</figcaption></figure>
+      <figure class="tile"><img src="images/1529.jpg" alt="Mom at a celebration"><figcaption>A special evening</figcaption></figure>
+      <figure class="tile"><img src="images/1492.jpg" alt="Close-up portrait of Mom"><figcaption>That lovely smile</figcaption></figure>
+      <figure class="tile"><img src="images/1491.jpg" alt="Mom seated at an event"><figcaption>Grace in every moment</figcaption></figure>
+      <figure class="tile"><img src="images/1440.jpg" alt="Mom at a decorated floral event"><figcaption>Beautiful memories</figcaption></figure>
+      <figure class="tile"><img src="images/1443.jpg" alt="Mom posing at an event"><figcaption>Always unforgettable</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="quote">
+    <blockquote>“Home is not a place. It is the love you give, the comfort you bring, and the way you make us feel.”</blockquote>
+    <p>With all our love · Mom</p>
+  </section>
+  <footer>Made with love, just for Mom ♡</footer>
+</body>
+</html>
